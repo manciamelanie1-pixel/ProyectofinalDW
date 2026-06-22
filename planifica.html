@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Planifica tu Viaje - Ruta Maya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ruta Maya - Turismo en Honduras">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet\" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet\" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo ruta maya-01.png" alt="logotipo ruta maya" class="img-fluid">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="#navbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="hoteles.html">Hoteles</a></li>
+                        <li class="nav-item"><a class="nav-link" href="experiencias.html">Experiencias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item active"><a class="nav-link" href="planifica.html">Planifica tu viaje</a></li>
+                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+                    </ul>
+                    	
+			 <ul class="navbar-nav ms-auto">
+
+				<li class="nav-item">
+					<a class="nav-link" href="#">
+						<i class="fa-brands fa-facebook"></i>
+					</a>
+				</li>
+
+				<li class="nav-item">
+					<a class="nav-link" href="#">
+						<i class="fa-brands fa-instagram"></i>
+					</a>
+				</li>
+
+				<li class="nav-item">
+					<a class="nav-link" href="#">
+						<i class="fa-brands fa-x-twitter"></i>
+					</a>
+				</li>
+            </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-planifica">
+        <div class="container text-center text-light">
+            <h1 class="hero-titulo">Planifica tu Viaje</h1>
+            <p>Diseña la aventura perfecta a tu medida a través de Honduras.</p>
+        </div>
+    </section>
+
+    <section id="icono">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-sm-6 col-lg-3 text-center">
+                    <img src="img/gps.png" alt="Destinos" class="icon">
+                    
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 text-center">
+                    <img src="img/suitcase.png" alt="Fechas" class="icon">
+                 
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 text-center">
+                    <img src="img/bus.png" alt="Pasajeros" class="icon">
+                    
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 text-center">
+                    <img src="img/reception.png" alt="Consejos" class="icon">
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form id="form1" name="form1" action="" method="post" class="p-4 shadow rounded bg-white text-dark">
+                    <legend class="fw-bold text-center mb-4 text-success">Encuentra tu próximo destino</legend>
+                    
+                    <div class="mb-3">
+                        <label for="destino" class="form-label fw-semibold">Destino</label>
+                        <input type="text" id="destino" class="form-control" placeholder="¿A dónde deseas ir?">
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="fecha-ida" class="form-label fw-semibold">Fecha de ida</label>
+                            <input type="date" id="fecha-ida" class="form-control">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="fecha-regreso" class="form-label fw-semibold">Fecha de regreso</label>
+                            <input type="date" id="fecha-regreso" class="form-control">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="personas" class="form-label fw-semibold">Personas</label>
+                        <input type="number" id="personas" class="form-control" placeholder="¿Cuántas personas van?" min="1">
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-success btn-lg px-5">Buscar opciones</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="recomienda" class="container my-5">
+        <h3 class="text-center mb-4 fw-bold">Consejos Rápidos para tu Viaje</h3>
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="p-3 bg-light rounded shadow-sm h-100 text-dark">
+                    <h5 class="text-success"><i class="bi bi-shield-check me-2"></i>Seguridad</h5>
+                    <p class="small text-muted mb-0">Lleva siempre una copia física de tus documentos de identidad y utiliza transporte autorizado.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="p-3 bg-light rounded shadow-sm h-100 text-dark">
+                    <h5 class="text-success"><i class="bi bi-wallet2 me-2"></i>Moneda</h5>
+                    <p class="small text-muted mb-0">La moneda oficial es el Lempira. Te recomendamos cargar efectivo para compras en mercados locales.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="p-3 bg-light rounded shadow-sm h-100 text-dark">
+                    <h5 class="text-success"><i class="bi bi-cloud-sun me-2"></i>Clima</h5>
+                    <p class="small text-muted mb-0">Honduras es tropical. Empaca ropa ligera, pero no olvides una chaqueta impermeable si visitas zonas altas.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="p-3 bg-light rounded shadow-sm h-100 text-dark">
+                    <h5 class="text-success"><i class="bi bi-translate me-2"></i>Conectividad</h5>
+                    <p class="small text-muted mb-0">Puedes adquirir tarjetas SIM locales de Claro o Tigo directamente en los aeropuertos principales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">Copyright © Ruta Maya. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+</body>
+</html>
